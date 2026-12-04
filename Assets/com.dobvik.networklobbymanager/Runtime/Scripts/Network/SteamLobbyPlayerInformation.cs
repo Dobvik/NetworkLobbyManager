@@ -8,8 +8,8 @@ namespace NetworkLobbyManager
     public class SteamLobbyPlayerInformation : NetworkBehaviour
     {
         [Header("Callbacks")]
-        private Callback<PersonaStateChange_t> personaStateChange;
-        private Callback<AvatarImageLoaded_t> avatarImageLoaded;
+        protected Callback<PersonaStateChange_t> personaStateChange;
+        protected Callback<AvatarImageLoaded_t> avatarImageLoaded;
 
         [Header("Events")]
         [HideInInspector] public UnityEvent<SteamLobbyPlayerInformation> onSteamIDChanged;

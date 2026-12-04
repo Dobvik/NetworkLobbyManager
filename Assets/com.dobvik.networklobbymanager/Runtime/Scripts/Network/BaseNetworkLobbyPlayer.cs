@@ -7,7 +7,7 @@ namespace NetworkLobbyManager
     {
         [SerializeField] private SteamLobbyPlayerInformation steamLobbyPlayerInformation;
 
-        public SteamLobbyPlayerInformation SteamLobbyPlayerInformation => steamLobbyPlayerInformation;
+        public virtual SteamLobbyPlayerInformation SteamLobbyPlayerInformation => steamLobbyPlayerInformation;
 
         #region MonoBehavior Functions
 

@@ -119,7 +119,7 @@ namespace NetworkLobbyManager
         
         #region Callbacks
         
-        private void OnPersonaStateChange(PersonaStateChange_t callback)
+        protected void OnPersonaStateChange(PersonaStateChange_t callback)
         {
             if (callback.m_ulSteamID == steamID.m_SteamID && callback.m_nChangeFlags == EPersonaChange.k_EPersonaChangeName)
             {
@@ -131,7 +131,7 @@ namespace NetworkLobbyManager
             }
         }
         
-        private void OnAvatarImageLoaded(AvatarImageLoaded_t callback)
+        protected void OnAvatarImageLoaded(AvatarImageLoaded_t callback)
         {
             if (callback.m_steamID.m_SteamID == steamID.m_SteamID)
             {

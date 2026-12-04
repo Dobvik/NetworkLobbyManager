@@ -90,6 +90,12 @@ namespace NetworkLobbyManager
         #endregion
         
         #region Server
+
+        [Server]
+        protected void SetSteamId(CSteamID newSteamID)
+        {
+            steamID = newSteamID;
+        }
         
         public override void OnStartServer()
         {

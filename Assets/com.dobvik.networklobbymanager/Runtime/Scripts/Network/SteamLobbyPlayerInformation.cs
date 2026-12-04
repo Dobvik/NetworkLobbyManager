@@ -70,7 +70,7 @@ namespace NetworkLobbyManager
         
         #region MonoBehavior Functions
 
-        private void OnEnable()
+        protected virtual void OnEnable()
         {
             if (!BaseSteamManager.Initialized)
             {

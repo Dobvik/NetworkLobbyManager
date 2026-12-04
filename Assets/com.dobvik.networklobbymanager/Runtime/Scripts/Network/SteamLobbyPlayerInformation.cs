@@ -55,7 +55,7 @@ namespace NetworkLobbyManager
 
         [Header("Debug")]
         [SyncVar(hook = nameof(SteamIDChanged))]
-        [SerializeField, ReadOnly] private CSteamID steamID;
+        [SerializeField, ReadOnly] protected CSteamID steamID;
 
         private void SteamIDChanged(CSteamID _, CSteamID newSteamID)
         {
